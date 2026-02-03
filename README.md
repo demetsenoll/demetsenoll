@@ -15,7 +15,6 @@ class DemetŞenol:
         self.name = "Demet Şenol"
         self.role = "Full Stack Software Engineer"
         self.location = "Bursa, Türkiye 🇹🇷"
-        self.company = "Coiltech"
         self.education = "Computer Engineering @ Selçuk University"
         self.gpa = "3.51 / 4.00 🎓"
         
@@ -72,52 +71,17 @@ me.say_hi()
 - 🏗️ **Clean Architecture** prensiplerine göre API'lar tasarlıyorum
 - 🎯 **RBAC** (Role-Based Access Control) ile yetkilendirme sistemleri
 - 🐳 **Docker** ile containerized deployment
-- 💼 **HR, MRP ve authentication** sistemleri üzerinde çalışıyorum
-- 🤖 Sualtı araçları için **Computer Vision** algoritmaları geliştirdim (Teknofest!)
+- 💼 **HR, MRP ve authentication sistemleri üzerinde çalışıyorum
 
 ---
 
-## 📊 GitHub İstatistiklerim
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=KULLANICI-ADIN&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=FFFFFF" alt="GitHub Stats" />
-  
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=KULLANICI-ADIN&theme=radical&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" alt="GitHub Streak" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KULLANICI-ADIN&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=FFFFFF" alt="Top Languages" />
-</div>
-
----
-
-## 🏆 Öne Çıkan Projeler
-
-### 🤿 Teknofest Abyssos - Otonom Sualtı Aracı
-> **Team Lead & Software Developer**
-- Python & YOLO ile görüntü işleme
-- Object detection ve sınıflandırma algoritmaları
-- NVIDIA Jetson Nano optimizasyonu
-
-### 🏢 Enterprise Web Applications
-> **FastAPI + React + PostgreSQL**
-- End-to-end full stack development
-- JWT authentication & RBAC
-- Docker containerization
-
-### 🌱 Sera İzleme Sistemi
-> **Arduino + IoT**
-- Sensör verileri toplama
-- Uzaktan sunucu entegrasyonu
-- Veri analizi ve görselleştirme
-
----
 
 ## 📫 Benimle İletişime Geçin
 
 <div align="center">
   
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SENIN-LINKEDIN)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/demet-senol)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:demet.senoll14@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=react&logoColor=white)](https://SENIN-PORTFOLIO)
 
 </div>
 
